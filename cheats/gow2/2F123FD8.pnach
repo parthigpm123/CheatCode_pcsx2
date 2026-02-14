@@ -1,0 +1,30 @@
+//Infinite Health (Remove if cause a glitch)
+patch=1,EE,20213760,extended,C440017C
+patch=1,EE,20213768,extended,E4400178
+//Infinite rage bar
+patch=1,EE,20335848,word,42C80000
+//Always Low Total Play Time
+patch=1,EE,202D86E8,extended,00000000
+//Max Red Orbs
+patch=1,EE,20335850,extended,000F423F
+//Timer Bar
+patch=1,EE,20335868,extended,00010501
+//Refill Timer L1 + Up
+patch=1,EE,D02D8080,extended,00001004
+patch=1,EE,20335844,extended,42C80000
+//Infinite Magic Usage
+patch=1,EE,20216514,extended,00000000
+//Infinite Double Jumps
+patch=1,EE,2022662C,extended,00000000
+//Infinite Magic
+patch=1,EE,20335840,extended,43480000
+//Have All Magic/Weapons
+patch=1,EE,20335834,extended,FFFFFFFF
+//Have All Gorgon Eyes
+patch=1,EE,00335876,extended,00000012
+//Have All Phoenix Feathers
+patch=1,EE,00335877,extended,00000012
+//Have All Cyclops Eyes
+patch=1,EE,0033587C,extended,00000014
+//Max Combo Hits
+patch=1,EE,2036B0F4,extended,0000270F
